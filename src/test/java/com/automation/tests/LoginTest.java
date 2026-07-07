@@ -20,7 +20,7 @@ public class LoginTest extends BaseTest {
         
         logStep("Verify login page is loaded");
         Assert.assertTrue(loginPage.isLoginPageLoaded(), 
-            "Login page should be loaded successfully");
+            "Login page should be loaded successfully- good job");
         
         logStep("Enter valid username");
         String username = config.getValidUsername();
